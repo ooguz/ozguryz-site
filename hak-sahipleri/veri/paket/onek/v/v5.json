@@ -1,0 +1,16 @@
+[
+[1928,"airmash-protocol-v5",1],
+[6430,"aws-cdk.asset-node-proxy-agent-v5",1],
+[13461,"cargo-v5",1],
+[17838,"cos-python-sdk-v5",1],
+[22715,"django-sendgrid-v5",1],
+[34917,"golang-github-golang-jwt-jwt-v5",6],
+[35845,"golang-github-shenwei356-unik.v5",14],
+[36065,"golang-github-vmihailenco-msgpack.v5",47],
+[36254,"golang-gopkg-jcmturner-gokrb5.v5",87],
+[36264,"golang-gopkg-olivere-elastic.v5",391],
+[36265,"golang-gopkg-pg.v5",110],
+[36267,"golang-gopkg-redis.v5",59],
+[80911,"qcloud/cos-sdk-v5",1],
+[88998,"rumqttc-v5-next",1]
+]

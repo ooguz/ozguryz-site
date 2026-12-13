@@ -1,0 +1,16 @@
+[
+[4541,"armature-h1",1],
+[5319,"async-h1b",1],
+[19465,"cyfs-async-h1",1],
+[21068,"deno_http_h1",1],
+[36285,"golang-h12-socks",13],
+[38218,"h10",1],
+[38219,"h11",1],
+[38220,"h12tiny-client-normalize",1],
+[38221,"h12tiny-client-sync",1],
+[38222,"h12tiny-tls-system",1],
+[40635,"hreq-h1",1],
+[40864,"http-service-h1",1],
+[79318,"python-h11",56],
+[89431,"rust-async-h1",33]
+]

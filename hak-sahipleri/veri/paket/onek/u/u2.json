@@ -1,0 +1,17 @@
+[
+[10129,"bitcoin-u256",1],
+[49390,"libauthen-u2f-perl",19],
+[49391,"libauthen-u2f-tester-perl",21],
+[50174,"libcrypt-u2f-server-perl",21],
+[71382,"pam-u2f",97],
+[73204,"php-code-lts-u2f-php-server",16],
+[80495,"python-u2flib-server",25],
+[88761,"ruby-u2f",21],
+[105596,"thruput-u256",1],
+[109355,"u24",1],
+[109356,"u256",1],
+[109357,"u2f",1],
+[109358,"u2o",5],
+[116513,"yubico/u2flib-server",1],
+[117231,"zkp-u256",1]
+]

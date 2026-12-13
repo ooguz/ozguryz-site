@@ -1,0 +1,16 @@
+[
+[6631,"(C) 2016-2020, ScyllaDB (c) 2017-2019, Red Hat, Inc. (c) 2014-2020, Cloudius Systems, Ltd. (c) 2010-2018, Intel Corporation (c) 2003-2013, Christopher M. Kohlhoff (c) 2012-2018, 6WIND S.A. (c) 2018, Luca Boccassi (c) 2010, David Malone (c) 2019, Elazar Leibovich (c) 2013, Prometheus Team (c) 2017-2018, Marvell International Ltd. (c) 2014-2017, IBM Corporation (c) 2015-2018, RehiveTech (c) 2015-2018, CESNET (c) 2015-2018, Cavium, Inc (c) 2016-2018, NXP (c) 2000-2018, Kitware, Inc. and Contributors (c) 2017, Marek Waszkiewicz (C) 2019, Lightbits Labs Ltd. (c) 2016, Canonical Limited. (c) 2019, Netcope Technologies, a.s. (c) 2015-2018, Atomic Rules LLC (c) 2015-2016, QLogic Corporation (c) 2017-2018, Semihalf. (c) 2013-2018, Broadcom (c) 2008-2018, Cisco Systems, Inc. (c) 2014-2016, Freescale",4091],
+[17907,"2013-2014 The ql Authors Jan Mercl",50],
+[23369,"Copyright (c) 2012, 2017. Intel Corporation. Copyright (c) 2005, 2006. QLogic Corporation.",143],
+[23681,"2008-2009 QLogic Corporation.",2],
+[28869,"Copyright 2011-2017 Intel Corporation. Copyright 2005-2017 Cisco Systems, Inc. Copyright 2015-2018, Cray Inc. Copyright 2015-2016, Los Alamos National Security, LLC. Copyright 2007, Nuova Systems, Inc. Copyright 2003-2014, Troy D. Hanson http:troydhanson.github.com/uthash/ Copyright 2012, Zilong Tan Copyright 2003-2006, PathScale, Inc. Copyright 2006-2012. QLogic Corporation. Copyright 2004-2005, Topspin Communications. Copyright 2010, Serge A. Zaitsev Copyright 2016, Argonne National Laboratory Copyright 2017-2020, Amazon.com, Inc. or its affiliates Copyright 2017, DataDirect Networks, Inc Copyright 2018-2019, System Fabric Works, Inc. Copyright 2019, Triad National Security, LLC Copyright 2020, Hewlett Packard Enterprise Development LP",1559],
+[43720,"2011, Aastha Mehta 2005, Alex Aizman 2002-2003, Ardis Technolgies 2014-2015, Chris Leech 2001-2002, Cisco Systems, Inc 2011, Dell Inc 2004-2005, Dmitry Yusupov 2004-2005, Dmitry Yusupov, Alex Aizman 2004, FUJITA Tomonori 1989-1991, Free Software Foundation, Inc 2006-2007, IBM Corporation 2006-2011, Mike Christie 2013, QLogic Corporation 2014, Red Hat Inc 2006-2015, Red Hat, Inc 2006, Voltaire Ltd",81],
+[43723,"2001, Adam Dunkels 2009-2011, Broadcom Corporation 2016, Cavium Inc 2014-2015, QLogic Corporation",48],
+[43724,"2004-2013, Broadcom Corporation 2014, QLogic Corporation",23],
+[51548,"2002-2009 Johann George 2006-2009 QLogic Corporation",7],
+[51549,"2002-2009 Johann George 2006-2009 QLogic Corporation 2012 Intel Corporation",1],
+[54311,"2005 PathScale, Inc. 2006-2009 QLogic Corporation 2015 Intel Corporation",5],
+[54313,"2006-2010, QLogic Corp. 2005, PathScale, Inc. 2013, Intel Corporation",10],
+[54320,"2015-2016, QLogic Corporation.",13],
+[54321,"2009-2011, System Fabric Works, Inc. 2009-2011, Mellanox Technologies Ltd. 2006-2007, QLogic Corporation. 2005, PathScale, Inc.",8]
+]

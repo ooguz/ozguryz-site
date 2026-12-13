@@ -1,0 +1,15 @@
+[
+[11929,"bulletproof-kzen",1],
+[18255,"crate_crypto_internal_eth_kzg_bls12_381",1],
+[18256,"crate_crypto_internal_eth_kzg_erasure_codes",1],
+[18257,"crate_crypto_internal_eth_kzg_maybe_rayon",1],
+[18258,"crate_crypto_internal_eth_kzg_polynomial",1],
+[18259,"crate_crypto_kzg_multi_open_fk20",1],
+[19173,"curv-kzen",1],
+[47703,"kzen-paillier",1],
+[47704,"kzg-rs",1],
+[47705,"kzykhys/php-csv-parser",1],
+[90400,"rust-gmp-kzen",1],
+[92580,"rust_eth_kzg",1],
+[117250,"zksync_kzg",1]
+]
